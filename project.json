@@ -1,0 +1,17 @@
+{
+  "number": 455,
+  "name": "flood-shelter-simulator",
+  "title": "Flood Shelter Simulator",
+  "niche": "shelter capacity and supplies planning",
+  "target_user": "community volunteers",
+  "primary_skill": "Python scenario analysis",
+  "secondary_skills": "Simulator, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "compare scenarios under explicit assumptions for shelter capacity and supplies planning.",
+  "input_data": "scenario parameters",
+  "expected_output": "scenario table and chart",
+  "uniqueness": "Domain flood-shelter addresses shelter capacity and supplies planning; workflow simulator uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 46,
+  "workflow_index": 5
+}
